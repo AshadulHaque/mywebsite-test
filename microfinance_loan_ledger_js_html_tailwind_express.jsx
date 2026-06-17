@@ -1,4 +1,4 @@
-export default function App() {
+.export default function App() {
   return (
     <div className="min-h-screen bg-gray-50 text-gray-900">
       <header className="sticky top-0 z-20 bg-white/80 backdrop-blur border-b">
